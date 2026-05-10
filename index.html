@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fresh Rebel - شرح الكود صفحة صفحة</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="mark">FR</span>
+    <div>
+      <h1>تفصيص كود Fresh Rebel</h1>
+      <p>شرح JavaScript و CSS و HTML hooks لكل صفحة بطريقة تدخل بيها المناقشة مطمن.</p>
+    </div>
+  </div>
+  <div class="toptools">
+    <button type="button" data-theme>دارك مود</button>
+    <button type="button" data-print>طباعة</button>
+  </div>
+</header>
+<main class="shell">
+  <aside class="sidebar">
+    <div class="studybox danger">
+      <strong>لو الوقت ضيق</strong>
+      <p>ابدأ بـ reservation، cart، menu، dark mode. دول أكتر حاجات فيها كلام JS.</p>
+    </div>
+    <label class="searchlabel" for="search">دور في الشرح</label>
+    <input id="search" class="search" type="search" placeholder="اكتب reservation أو checkField أو cart">
+    <div class="filters" id="filters">
+      <button type="button" class="pill active" data-filter="all">الكل</button>
+      <button type="button" class="pill" data-filter="page">صفحات</button>
+      <button type="button" class="pill" data-filter="js">JavaScript</button>
+      <button type="button" class="pill" data-filter="css">CSS</button>
+    </div>
+    <nav class="toc" id="toc" aria-label="فهرس الشرح"></nav>
+  </aside>
+  <section class="content">
+    <section class="hero">
+      <p class="eyebrow">نسخة مناقشة بكرة</p>
+      <h2>مش مجرد شرح عام، ده تفصيص للصفحات والكود اللي فعلاً في موقعك.</h2>
+      <p>كل كارت فيه: الصفحة بتعمل إيه، CSS المستخدم، JavaScript المستخدم، كود حقيقي من المشروع، وسؤال متوقع بإجابة جاهزة.</p>
+      <div class="cardsummary">
+        <div><strong id="countSections">0</strong><span>قسم</span></div>
+        <div><strong>10</strong><span>صفحات</span></div>
+        <div><strong>جاهز</strong><span>للمناقشة</span></div>
+      </div>
+    </section>
+    <div id="resultNote" class="resultnote"></div>
+    <div id="cards" class="cards"></div>
+  </section>
+</main>
+<footer class="footer">افتح index.html من غير إنترنت. الشرح مبني على كود الموقع نفسه.</footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
